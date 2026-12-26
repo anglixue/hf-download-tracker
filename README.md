@@ -7,9 +7,9 @@ These counts are retrieved from the [Hugging Face dataset](https://huggingface.c
 
 <!-- download-stats:start -->
 
-- Downloads in the last 30 days: **33,417**
-- Total downloads: **94,901**
+- Downloads in the last 30 days: **35,402**
+- Total downloads: **97,167**
 
-Last updated: 2026-12-25 05:09:31 UTC.
+Last updated: 2026-12-26 05:07:31 UTC.
 
 <!-- download-stats:end -->
